@@ -68,3 +68,35 @@ git clone [https://github.com/harishnirmalkar2128-hub/form-digitizer.git](https:
 cd form-digitizer
 
 ```
+2. Create and activate a virtual environment:
+```bash
+# Windows
+python -m venv .venv
+.venv\Scripts\activate
+
+# Mac/Linux
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+3. Install dependencies:
+```bash
+pip install -r requirements.txt
+```
+(Note: If you are using EasyOCR and face DLL errors on Windows, ensure Microsoft Visual C++ Redistributable is installed).
+
+4. Train the CNN Model (First time only):
+The project requires a trained model file (models/digit_cnn.pth). Run the training script to download the EMNIST dataset and train the model:
+```bash
+python train_digit.py
+```
+Wait for the training to finish (approx. 10-15 mins on CPU). It will achieve ~98% accuracy on the test set.
+
+5. Run the Streamlit App:
+```bash
+streamlit run app.py
+```
+
+
+
+
