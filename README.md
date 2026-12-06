@@ -100,8 +100,8 @@ streamlit run app.py
 
 
 🚀 Future Enhancements
-*Support for multi-page PDF forms
-*Integration with Google Sheets API for direct cloud syncing.
-*Expanding the CNN to recognize handwritten alphabets (EMNIST Letters) for fully handwritten forms.
+* **Support for multi-page PDF forms**
+* **Integration with Google Sheets API for direct cloud syncing**
+* **Expanding the CNN to recognize handwritten alphabets (EMNIST Letters) for fully handwritten forms**
 
 
