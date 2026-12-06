@@ -96,8 +96,13 @@ Wait for the training to finish (approx. 10-15 mins on CPU). It will achieve ~98
 ```bash
 streamlit run app.py
 ```
-🖥️ Application Preview
+## 🖥️ Application Preview
 
+### 1. Main Dashboard
+![Main Dashboard](screenshots/home.png)
+
+### 2. Extracted Results & Verification
+![Extracted Results](screenshots/results.png)
 
 ---
 
@@ -112,6 +117,8 @@ The project processes a scanned form from start to finish in 7 simple steps:
 5. **Digit Recognition:** The custom **PyTorch CNN** model recognizes handwritten digits in the **Roll Number** and **Marks** fields.
 6. **Smart Validation:** The extracted results are checked against validation rules, and any fields with low confidence are highlighted in **red** for manual review.
 7. **CSV Export:** Once verified, the final clean data can be downloaded directly as a **CSV** file.
+
+---
 
 🚀 Future Enhancements
 * **Support for multi-page PDF forms**
