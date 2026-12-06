@@ -57,12 +57,13 @@ form-digitizer/
 ├── requirements.txt       # Python dependencies
 └── data/                  # Folder for sample form images
 
-```bash
+```
 
 ⚙️ Installation & Setup
 Follow these steps to run the project on your local machine:
 
 1. Clone the repository
+```bash
 git clone [https://github.com/harishnirmalkar2128-hub/form-digitizer.git](https://github.com/harishnirmalkar2128-hub/form-digitizer.git)
 cd form-digitizer
 
