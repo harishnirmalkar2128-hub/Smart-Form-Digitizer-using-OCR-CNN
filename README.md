@@ -104,4 +104,24 @@ streamlit run app.py
 * **Integration with Google Sheets API for direct cloud syncing**
 * **Expanding the CNN to recognize handwritten alphabets (EMNIST Letters) for fully handwritten forms**
 
+---
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!  
+Feel free to check the [issues page](https://github.com/harishnirmalkar2128-hub/form-digitizer/issues) if you want to report a bug or suggest a new feature.
+
+---
+
+## 📝 License
+
+This project is created for academic purposes (**MCA Final Year Project**). It is open-source and free to use for learning and research.
+
+---
+
+## 👨‍💻 Author
+
+* **Name:** Harish Nirmalkar
+* **Course:** Master of Computer Applications (MCA)
+* **GitHub:** [@harishnirmalkar2128-hub](https://github.com/harishnirmalkar2128-hub)
 
