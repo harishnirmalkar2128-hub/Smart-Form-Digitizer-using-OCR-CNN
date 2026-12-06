@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pytesseract
+easyocr
+torch
+torchvision
+pandas
+streamlit
+Pillow
