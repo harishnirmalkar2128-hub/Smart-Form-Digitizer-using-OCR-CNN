@@ -1,0 +1,5 @@
+.venv/
+models/
+*.pth
+__pycache__/
+data/samples/
