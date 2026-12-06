@@ -12,3 +12,6 @@ data/samples/
 # Models
 models/
 *.pth
+
+*.pth
+temp_form.png
