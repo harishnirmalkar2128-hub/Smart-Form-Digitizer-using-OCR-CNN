@@ -99,6 +99,20 @@ streamlit run app.py
 🖥️ Application Preview
 
 
+---
+
+## 🔄 How It Works
+
+The project processes a scanned form from start to finish in 7 simple steps:
+
+1. **Upload Form:** The user uploads a scanned form image through the **Streamlit** web app.
+2. **Image Cleaning:** The image is automatically cleaned—tilted scans are straightened (deskewed), converted to black-and-white (binarized), and table lines are removed.
+3. **Field Detection:** **OpenCV** detects the bounding boxes around each form field.
+4. **Text Extraction:** **EasyOCR** reads and extracts printed/handwritten text from the **Name** and **Date** fields.
+5. **Digit Recognition:** The custom **PyTorch CNN** model recognizes handwritten digits in the **Roll Number** and **Marks** fields.
+6. **Smart Validation:** The extracted results are checked against validation rules, and any fields with low confidence are highlighted in **red** for manual review.
+7. **CSV Export:** Once verified, the final clean data can be downloaded directly as a **CSV** file.
+
 🚀 Future Enhancements
 * **Support for multi-page PDF forms**
 * **Integration with Google Sheets API for direct cloud syncing**
