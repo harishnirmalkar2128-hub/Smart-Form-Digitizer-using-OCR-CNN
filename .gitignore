@@ -1,2 +1,15 @@
-/data/EMNIST
+# Python cache
+__pycache__/
 *.pyc
+
+# Datasets (Bahut badi files)
+data/EMNIST/
+data/samples/
+
+# Virtual Environment
+.venv/
+
+# Models
+models/
+*.pth
+temp_form.png
