@@ -96,7 +96,12 @@ Wait for the training to finish (approx. 10-15 mins on CPU). It will achieve ~98
 ```bash
 streamlit run app.py
 ```
+🖥️ Application Preview
 
 
+🚀 Future Enhancements
+*Support for multi-page PDF forms
+*Integration with Google Sheets API for direct cloud syncing.
+*Expanding the CNN to recognize handwritten alphabets (EMNIST Letters) for fully handwritten forms.
 
 
