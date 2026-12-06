@@ -41,3 +41,29 @@ Offices, educational institutions, and hospitals still rely heavily on paper for
 | **Data Handling** | Pandas |
 
 ---
+## 📂 Project Structure
+
+```text
+form-digitizer/
+│
+├── app.py                 # Streamlit web application (Frontend)
+├── pipeline.py            # Main orchestration pipeline
+├── preprocess.py          # Image deskewing, binarization, and line removal
+├── field_extractor.py     # Auto-detects bounding boxes for fields
+├── ocr_engine.py          # EasyOCR wrapper for text recognition
+├── cnn_digit.py           # PyTorch CNN model architecture
+├── train_digit.py         # Script to train the CNN on EMNIST dataset
+├── config.py              # Confidence thresholds and validation rules
+├── requirements.txt       # Python dependencies
+└── data/                  # Folder for sample form images
+
+```bash
+
+⚙️ Installation & Setup
+Follow these steps to run the project on your local machine:
+
+1. Clone the repository
+git clone [https://github.com/harishnirmalkar2128-hub/form-digitizer.git](https://github.com/harishnirmalkar2128-hub/form-digitizer.git)
+cd form-digitizer
+
+```
